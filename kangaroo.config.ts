@@ -3,43 +3,43 @@ import { defineConfig } from './src/main/defineConfig';
 export default defineConfig({
   appId: 'org.holochain.dino-adventure',
   productName: 'Dino Adventure',
-  version: '0.3.1',
+  version: '0.3.2-rc.0',
   macOSCodeSigning: true,
   windowsEVCodeSigning: false,
   fallbackToIndexHtml: true,
   autoUpdates: true,
   systray: true,
   webhapp: {
-    url: 'https://github.com/holochain/dino-adventure/releases/download/v0.3.1/dino-adventure-v0.3.1.webhapp',
-    sha256: 'cef71c21eeb43dfc394912ae1c425f4469e4125f09849759e19dd09794c80220',
+    url: 'https://github.com/holochain/dino-adventure/releases/download/v0.3.2-rc.0/dino-adventure-v0.3.2-rc.0.webhapp',
+    sha256: '8215d8b5fe3a21aba96efb5431b4e4856d25ecb8b7064b252a0cab04e6fb96de',
   },
   passwordMode: 'password-optional',
   bootstrapUrl: 'https://dev-test-bootstrap2.holochain.org/',
   relayUrl: 'https://dev-test-bootstrap2.holochain.org/',
   bins: {
-    holochainVersion: '0.7.1',
+    holochainVersion: '0.7.2-rc.0',
     holochain: {
       sha256: {
         'x86_64-unknown-linux-gnu':
-          '0c14700874349c8417c4bfebfe845e7ab036757442e4388e50dd622bb3c89974',
+          '417ac065864f8f033986acdbf1825873ba5eba1aff34e6887f76150db342e25d',
         'aarch64-unknown-linux-gnu':
-          'dcf9ad7f90ae32b2a3dab6b6bae560760403c5bba94d7c02da608930c42cb2fa',
+          '28a776c09980134a706bc29f460dded43ea3ada3935a690e95a4a8c6581b81d5',
         'x86_64-pc-windows-msvc.exe':
-          '59261119a3ad3e51cd33d996be3110d39a5c4d1cc7c34c173a28efec137bb5b1',
-        'x86_64-apple-darwin': '9fcbcb770ef7d60bd6c6a8ca94a4a715ffd24d8b4daf43fb1b76a162b0493a40',
-        'aarch64-apple-darwin': '5a2a4b1db5e2aa2cfa6b2b480c12633de92a20850852a2c58a97721a19771ad6',
+          '4051c9928970fa6ff4aa0ead9caa321b7ae8a9cf8dbbe49da0de6f9e719bcd1a',
+        'x86_64-apple-darwin': '4e5a9b1dfae8c7acc7dab1ce2e09e2be00fea2efca782ac163d6b5c8345b8bbb',
+        'aarch64-apple-darwin': '9dee4f30230886a6c199e337d475fdbceabcbd7b89299761464eae9bad6962de',
       },
     },
     lair: {
       sha256: {
         'x86_64-unknown-linux-gnu':
-          '87c7a02556d47d950f0d4284bfdb4e37737b0bc98afe038955817793606d669a',
+          '67b2619b84acfc9c1e85edc8e0ae6e3da2378ae204784e8bdd11f1c6a3696954',
         'aarch64-unknown-linux-gnu':
-          '69a96c3b06eec29a288f04ecf0210bb281697423a3ee10bc393ceea0d712c823',
+          '09d749c7bb8cd725f78fa3bc274c6c1505afe5465787f943fe16d52d2fe5adfc',
         'x86_64-pc-windows-msvc.exe':
-          '16750b08e5ddd50a04f493142bc85b33cc6bfaf0ef7c7fe9cb215129787a923f',
-        'x86_64-apple-darwin': '34a40c1b4324801db1c028dafaf82ea3276c808971c6ad1830fcf445e6f35419',
-        'aarch64-apple-darwin': '1e074d8587b8bc2125d9a379a443c27363b8e60955cad5faa8638d653dd19289',
+          '960b38d14529b83d43148ae7493b2614f80e1a90f1551523b166ae6e22032e98',
+        'x86_64-apple-darwin': '69f072a1356a055879b650207b78ad06de373339f23c447a87a3f9af820f3e23',
+        'aarch64-apple-darwin': '37a6214cf15e11ac4ac45d9cc09340051bfb6e2ca5a454905121c3fde50f49ff',
       },
     },
   },
