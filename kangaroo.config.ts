@@ -1,14 +1,18 @@
 import { defineConfig } from './src/main/defineConfig';
 
 export default defineConfig({
-  appId: 'org.holochain.kangaroo-electron',
-  productName: 'Holochain Kangaroo Electron',
-  version: '0.1.0',
-  macOSCodeSigning: false,
+  appId: 'org.holochain.dino-adventure',
+  productName: 'Dino Adventure',
+  version: '0.3.3-rc.0',
+  macOSCodeSigning: true,
   windowsEVCodeSigning: false,
   fallbackToIndexHtml: true,
   autoUpdates: true,
   systray: true,
+  webhapp: {
+    url: 'https://github.com/holochain/dino-adventure/releases/download/v0.3.3-rc.0/dino-adventure-v0.3.3-rc.0.webhapp',
+    sha256: '542ea1849abe0b6aca7abd3f382f717c19f3ed293201960d8814cba9900c539e',
+  },
   passwordMode: 'password-optional',
   bootstrapUrl: 'https://dev-test-bootstrap2.holochain.org/',
   relayUrl: 'https://dev-test-bootstrap2.holochain.org/',
